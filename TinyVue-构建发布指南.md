@@ -56,6 +56,14 @@ pnpm build:ui grid -t 6.2
 5. 修改依赖的版本号 3.6.2 -> 3.6.1
 6. 执行命令 `npm publish`
 
+由于 @opentiny/vue 的依赖组件包版本使用波浪线语法 `"@opentiny/vue-grid": "~3.6.0"`，因此用户只需要重新 `npm i` 即可更新 TinyVue 补丁版本。
+
+```
+"dependencies": {
+  "@opentiny/vue-grid": "~3.6.0",
+}
+```
+
 4. 只构建单个组件的 Vue2 版本
 
 用于单个组件在 Vue2 中有 bug，需要修复和发包的时候。
