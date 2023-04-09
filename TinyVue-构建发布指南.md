@@ -9,6 +9,8 @@
 
 ## 发布 @opentiny/vue-renderless
 
+步骤如下：
+
 - 进入 packages/renderless 子包目录 `cd packages/renderless`
 - 在 package.json 中修改版本号
 - 执行构建命令 `pnpm build`
