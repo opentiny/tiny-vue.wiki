@@ -39,6 +39,10 @@ Vue2 产物在 packages/dist2，Vue3 产物在 packages/dist3
 ```
 pnpm build:ui -t 6.1 -tv 6.0
 ```
+发布运行时runtime包
+```
+pnpm build:runtime
+```
 
 3. 构建单个组件
 
