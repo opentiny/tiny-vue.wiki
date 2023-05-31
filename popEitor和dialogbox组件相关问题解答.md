@@ -5,7 +5,8 @@
 
 ## 解决方案：
 ### 配置auto-lookup为false，设置初始化不请求数据，也可以调用this.$refs.popeditor.handleSearch()主动调用请求方法，具体案例如下：
-`<template>
+```vue
+<template>
   <tiny-popeditor
     multi
     :remote-search="remoteSearch"
@@ -94,7 +95,7 @@ export default {
   }
 }
 </script>
-`
+```
 
 # 2. popEditor 联动机制
 场景需求：表单里popEditor 需要实现多级联动，需实现数据的懒加载。
@@ -109,7 +110,8 @@ export default {
 
 
 # 解决方案：可以通过在dialogbox、modal框内部第一层div设置v-if值来解决，案例如下：
-`<template>
+```vue
+<template>
   <div>
     <tiny-button @click="boxVisibility = true">弹出表单</tiny-button>
     <tiny-dialog-box :visible="boxVisibility" @update:visible="boxVisibility = $event" title="消息" width="30%" :is-form-reset="false">
@@ -225,6 +227,6 @@ export default {
   }
 }
 </script>
-`
+```
 
 
