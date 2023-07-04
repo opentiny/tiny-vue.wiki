@@ -1,1 +1,1 @@
-Welcome to the tiny-vue wiki!
+Welcome to the TinyVue wiki!
