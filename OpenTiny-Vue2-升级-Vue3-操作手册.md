@@ -1,13 +1,15 @@
 ## 1 创建一个 Vue2 项目
 
 ### 1.1 打开VSCode软件，使用Ctrl+~快捷键打开终端。执行以下命令安装Vue CLI工具。
+
 安装 Vue CLI @vue/cli 5.0.8
 
-```                            
+```
 npm install -g @vue/cli
 ```
                             
 ### 1.2 使用 Vue CLI 创建一个 Vue2 项目。
+
 创建 Vue2 项目
 
 ```                           
@@ -32,16 +34,19 @@ npm run serve
 ```
 
 ### 1.4 创建好之后执行以下命令进入项目目录：
+
 ```                       
 cd opentiny-vue2-to-vue3
 ```
                             
 ### 1.5 接着执行以下命令启动项目
+
 ```                      
 npm run serve
 ```
                             
 输出以下日志说明启动成功
+
 ```
 App running at:
 
@@ -49,18 +54,24 @@ App running at:
 
 - Network: http://192.168.1.102:8080/
 ```
+
 效果如下
+
 ![image](https://github.com/opentiny/tiny-vue/assets/9566362/700891f7-12f7-4ae1-a5b3-83f90e215561)
 
 
 ## 2 使用 OpenTiny 搭建表单/表格页面
 
 ### 2.1 安装 VueRouter和OpenTiny Vue组件库
+
 ```                      
 npm i vue-router@3 @opentiny/vue@2
 ```
+
+修改`package.json`文件中的 vue / vue-template-compiler 版本号前面的 `^`，删除 package-lock.json 文件，执行下 npm i 
                             
 ### 2.2 在src/main.js文件中写入以下代码
+
 ```                       
 import Vue from 'vue'
 import App from './App.vue'
@@ -93,6 +104,7 @@ new Vue({
 ```
                             
 ### 2.3 在App.vue文件中写入以下内容：
+
 ```                     
 <template>
   <div id="app">
@@ -153,24 +165,29 @@ export default {
 ```
                             
 ### 2.6 在FormPage.vue中使用 OpenTiny Vue 的Form组件
+
 打开链接：
 
 https://opentiny.design/tiny-vue/zh-CN/os-theme/components/form
 
 复制Form组件示例代码：
+
 ![image](https://github.com/opentiny/tiny-vue/assets/9566362/9124079f-0fbf-401a-9d38-255bb0edb7c7)
 
 
 在FormPage.vue中粘贴复制好的代码。
 
 ### 2.7 同理ListPage.vue文件需要复制Grid组件代码，打开链接：
+
 https://opentiny.design/tiny-vue/zh-CN/os-theme/components/grid
 
 复制Grid组件示例代码：
+
 ![image](https://github.com/opentiny/tiny-vue/assets/9566362/c7c2725a-ea10-4a9b-933e-a5856b4104f5)
 
 
 ### 2.8 切换Home/Form/List路由
+
 效果如下
 
 ![image](https://github.com/opentiny/tiny-vue/assets/9566362/3f769d5c-fd81-4fd7-a957-e00dbf0977dd)
@@ -194,6 +211,7 @@ https://opentiny.design/tiny-vue/zh-CN/os-theme/components/grid
 ## 3 平滑升级 Vue3
 
 ### 3.1 安装 gogocode
+
 ```                              
 npm install gogocode-cli -g
 ```
@@ -207,11 +225,13 @@ gogocode --version
 0.2.28
 
 3.2 转换源码
+
 ```                          
 gogocode -s ./src -t gogocode-plugin-vue -o ./src
 ```
                             
 中间有一个确认的步骤，需要输入 y，按Enter确认
+
 ![image](https://github.com/opentiny/tiny-vue/assets/9566362/9c0073e4-d38c-49ec-add4-5381479d68eb)
 
 
@@ -223,7 +243,9 @@ gogocode -s ./src -t gogocode-plugin-vue -o ./src
 
 问题二：Failed to resolve component: router-link
 
+
 解决方案：修改main.js中use(router)代码顺序即可
+
 ```
 window.$vueApp = Vue.createApp(App)
 window.$vueApp.use(router) // 这一行代码需要放到 mount 之前
@@ -231,6 +253,7 @@ window.$vueApp.mount('#app')
 ```
 
 ### 3.3 升级依赖
+
 ```                           
 gogocode -s package.json -t gogocode-plugin-vue -o package.json
 ```
