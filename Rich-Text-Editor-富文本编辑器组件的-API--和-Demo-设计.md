@@ -13,6 +13,7 @@ props
 | v-model | string | '' | 富文本编辑器内容，是一段 HTML 字符串 |
 | toolbar-config | IRichToolbarConfig | ? | 配置工具栏 |
 
+
 ```
 interface IRichToolbarConfig {
   menus: string[][]
