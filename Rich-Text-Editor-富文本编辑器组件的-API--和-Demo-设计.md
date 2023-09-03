@@ -16,6 +16,7 @@ props
 | max-length | number | | 设置最大字符数 |
 | toolbar-config(没想清楚之前可先不做) | IRichToolbarConfig | ? | 配置工具栏 |
 | editor-config(没想清楚之前可先不做) | IRichEditorConfig | ? | 配置编辑器 |
+| image-upload(没想清楚之前可先不做) | IImageUpload | ? | 配置图片上传 |
 
 ```
 interface IRichToolbarConfig {
