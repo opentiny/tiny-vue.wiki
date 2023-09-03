@@ -11,8 +11,11 @@ props
 | 名称 | 类型 | 默认值 | 描述 |
 | -- | -- | -- | -- |
 | v-model | string | '' | 富文本编辑器内容，是一段 HTML 字符串 |
-| toolbar-config | IRichToolbarConfig | ? | 配置工具栏 |
-| editor-config | IRichEditorConfig | ? | 配置编辑器 |
+| options | IOptions | | 透传tiptap的options |
+| disabled | boolean | false | 禁用态 |
+| max-length | number | | 设置最大字符数 |
+| toolbar-config(没想清楚之前可先不做) | IRichToolbarConfig | ? | 配置工具栏 |
+| editor-config(没想清楚之前可先不做) | IRichEditorConfig | ? | 配置编辑器 |
 
 ```
 interface IRichToolbarConfig {
