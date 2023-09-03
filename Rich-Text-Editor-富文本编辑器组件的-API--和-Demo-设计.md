@@ -29,10 +29,15 @@ events
 
 | 名称 | 类型 | 默认值 | 描述 |
 | -- | -- | -- | -- |
-| change |Function | '' | 富文本编辑器内容变化 |
+| change | Function | '' | 富文本编辑器内容变化 |
+| selection-change | Function | '' | 富文本编辑器光标变化 |
+| focus | Function | '' | 获得焦点 |
+| blur | Function | '' | 失去焦点 |
 
 
 methods
+
+设计组件ref，可以透传tiptap实例的方法
 
 slots
 
