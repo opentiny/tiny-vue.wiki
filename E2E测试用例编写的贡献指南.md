@@ -2,12 +2,14 @@
 
 ## 一、安装本地测试环境
 1. 先安装好项目的npm依赖
+
 在项目根目录下：
 ```bash
 pnpm install
 ```
 
 2. 安装测试用的浏览器
+
 在项目根目录下：
 ```bash
 pnpm install:browser
