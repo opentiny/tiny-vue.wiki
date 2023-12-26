@@ -21,7 +21,7 @@
 一个根元素类名为tiny-组件名，另一个则可以在某尾加一个__wrapper，即tiny-组件名__wrapper。
 
 
-### 2.4 以button-group为例
+### 2.4 以button-group为例《我们实操一下》
 
 
 
