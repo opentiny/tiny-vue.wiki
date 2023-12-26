@@ -24,3 +24,17 @@
 ### 2.4 以button-group为例
 
 
+
+
+从第二个mr中找问题：
+https://github.com/opentiny/tiny-vue/pull/395/files#diff-4143ae55edbbe0169ee3e77a5a2d083742d2e180b4e8a58826aec4fef7f9c36f
+
+从第三个mr中找问题：
+
+https://github.com/opentiny/tiny-vue/pull/932/files 
+
+从第四个mr中找问题：
+
+https://github.com/opentiny/tiny-vue/pull/950/files 
+
+找一下上面的mr有哪些问题，这么改的依据是什么？
