@@ -187,6 +187,7 @@ await rowLocator
 
 可以在项目根目录执行命令：
 ```bash
+pnpm run site // 执行测试命令之前需要打开官网
 pnpm run test:e2e3 [后面可选跟文件名/目录名]
 ```
 
