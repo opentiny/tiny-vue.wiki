@@ -193,7 +193,7 @@ pnpm run test:e2e3 [后面可选跟文件名/目录名]
 
 推荐使用vsCode插件运行测试用例：
 
-用Playwright Test for VSCode：点击vscode左侧侧边栏的“Testing”标签，在展开的面板下再展开“TEST EXPLORER”就就能有运行指定测试用例的按钮：
+用Playwright Test for VSCode：点击vscode左侧侧边栏的“Testing”标签，在展开的面板下再展开“TEST EXPLORER”就能有运行指定测试用例的按钮：
 
 ![图片](https://github.com/opentiny/tiny-vue/assets/104079404/683280d5-b1bd-4d77-9a4b-f1c511a38759)
 
