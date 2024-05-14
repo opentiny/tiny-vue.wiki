@@ -41,6 +41,10 @@ const design = ref({
 
 ```
 
+效果：
+
+
+
 你可以在 Playground 代码演练场上查看效果。
 
 <details>
