@@ -41,8 +41,9 @@ const design = ref({
 
 ```
 
-效果：
+效果如下：
 
+![image](https://github.com/opentiny/tiny-vue/assets/9566362/f5e228f2-8975-4733-ad14-7caceead8e80)
 
 
 你可以在 Playground 代码演练场上查看效果。
