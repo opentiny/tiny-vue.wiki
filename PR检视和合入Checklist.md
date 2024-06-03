@@ -1,0 +1,12 @@
+为了保障组件质量和用户体验，Committer（代码检视者）应该认真审视每一个合入的PR，遵循一定的流程和规范，对于不符合规范的PR应该提出检视意见，逐步形成重视规范和质量的社区开发氛围。
+
+因此我们梳理了以下PR检视的Checklist（持续完善中）：
+- PR标题是否符合[命名规范](https://github.com/opentiny/tiny-vue/blob/dev/CONTRIBUTING.zh-CN.md#pull-request-%E7%9A%84%E6%A0%87%E9%A2%98)
+- PR标题中是否标记了修改的组件，以便触发对应组件的E2E测试用例。例如：`feat(button): [button] 描述信息`
+- PR描述中是否关联Issue单，以便PR合入之后自动关闭对应的Issue单
+- PR描述中的自检项是否勾选
+- E2E测试用例是否全部通过
+- 新组件和组件新特性，是否有破坏性变更，是否补充相关 api 和 demo 文档，是否补充E2E测试用例
+- 新组件/新API是否[标记版本信息](https://github.com/opentiny/tiny-vue/wiki/%E5%AE%98%E7%BD%91%E6%B7%BB%E5%8A%A0%E7%BB%84%E4%BB%B6%E6%97%A5%E8%90%BD%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF#Beta%E7%89%88%E6%9C%AC)
+- PR是否遵循单一职责原则，将影响面控制在单个组件中
+- 代码是否符合规范，通过ESLint检查
