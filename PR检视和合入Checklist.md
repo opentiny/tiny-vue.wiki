@@ -5,6 +5,7 @@
 - PR标题中是否标记了修改的组件，以便触发对应组件的E2E测试用例。例如：`feat(button): [button] 描述信息`
 - PR描述中是否关联Issue单，以便PR合入之后自动关闭对应的Issue单
 - PR描述中的自检项是否勾选
+- PR是否勾选上对应合适的标签tag
 - E2E测试用例是否全部通过
 - 新组件和组件新特性，是否有破坏性变更，是否补充相关 api 和 demo 文档，是否补充E2E测试用例
 - 新组件/新API是否[标记版本信息](https://github.com/opentiny/tiny-vue/wiki/%E5%AE%98%E7%BD%91%E6%B7%BB%E5%8A%A0%E7%BB%84%E4%BB%B6%E6%97%A5%E8%90%BD%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF#Beta%E7%89%88%E6%9C%AC)
