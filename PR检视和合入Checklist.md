@@ -13,3 +13,4 @@
 - 新组件/新API是否[标记版本信息](https://github.com/opentiny/tiny-vue/wiki/%E5%AE%98%E7%BD%91%E6%B7%BB%E5%8A%A0%E7%BB%84%E4%BB%B6%E6%97%A5%E8%90%BD%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF#Beta%E7%89%88%E6%9C%AC)
 - PR是否遵循单一职责原则，将影响面控制在单个组件中
 - 代码是否符合规范，通过ESLint检查
+- 如果是在当前工程中新建的分支，需要勾选在PR合入后删除该分支
