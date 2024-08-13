@@ -9,8 +9,10 @@
 
 ### 使用说明
 我们将从组件维度和API维度分别阐述下自己的生命周期
-组件：experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
-API: stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
+#### 组件：
+experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
+#### API: 
+stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
 
 
 ### 效果一：给官网目录的组件项打标签，显示组件维护的状态。
