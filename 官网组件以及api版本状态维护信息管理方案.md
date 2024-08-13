@@ -1,7 +1,5 @@
-本文关于官网组件的日落信息实现的细节以及用法。
+本文关于官网组件以及api版本状态维护信息管理方案。
 
-[实现PR](https://github.com/opentiny/tiny-vue/pull/977)
-[使用PR](https://github.com/opentiny/tiny-vue/pull/987)
 
 ## 实现说明
 采用 **数据** 和 **显示控制** 分离的思路。
