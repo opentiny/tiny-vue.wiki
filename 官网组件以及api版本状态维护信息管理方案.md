@@ -57,31 +57,12 @@ interface IVersionMetaData {
 [组件的实现](https://github.com/opentiny/tiny-vue/blob/dev/examples/sites/src/views/components/VersionTip.vue)
 
 有几个比较常用的属性需要说明：
-1. stages
 
-声明着组件有哪些版本状态
-```ts
-stages: {
-  type: Array as PropType<STAGE[]>,
-  default: () => [STAGE.experimental, STAGE.deprecated, STAGE.removed]
-}
-```
-
-2. briefStage
-
-声明组件目前处于哪个版本状态，这个属性会对应一个 computed 值，这个 computed 值才是真正显示当前版本状态的值。
-
-如果不声明，会通过 stages 和 metaData 计算出这个值。
-```ts
-briefStage: {
-  type: Object as PropType<STAGE>
-}
-```
-3. tip
+1. tip
 
 如果声明了，会覆盖计算出的版本的描述信息。
 
-4. extendTip
+2. extendTip
 
 版本提示描述中额外的说明。
 
