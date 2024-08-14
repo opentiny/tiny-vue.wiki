@@ -7,9 +7,9 @@
 ### 使用说明
 我们将从组件维度和API维度分别阐述下自己的生命周期
 #### 组件：
-experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
+experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(弃用阶段) -->  toBeRemoved(被移除阶段)
 #### API: 
-stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
+stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemoved(被移除阶段)
 
 为了保证使用的方便和最小的心智负担，提供一个统一的配置方式，如下所示：
 
@@ -21,7 +21,7 @@ interface Meta {
     experimental?: VersionString 
     stable?: VersionString 
     deprecated?: VersionString 
-    toBeRemove?: VersionString 
+    toBeRemoved?: VersionString 
   }
 ```
 根据组件或者属性的特性，选择一个或者多个生命周期填写对应的版本号，下面以 `button` 组件为例分别展示三种使用场景。
