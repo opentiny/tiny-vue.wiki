@@ -14,25 +14,29 @@ experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(
 #### API: 
 stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
 
+为了保证使用的方便和最小的心智负担，提供一个统一的配置方式如下：
+```ts
+type VersionString = '3.x.x' | '2.x.x'
+
+interface Meta {
+    experimental?: VersionString 
+    stable?: VersionString 
+    deprecated?: VersionString 
+    toBeRemove?: VersionString 
+  }
+```
+
 
 ### 效果一：给官网目录的组件项打标签，显示组件维护的状态。
-
-[效果：声明组件Beta状态](#Beta版本)
-
-在我们的官网菜单配置文件中，可以添加以下格式对官网菜单项打标签，给用户浏览提示： sites/demos/pc/menus.js#mark
+在我们的官网菜单配置文件中，可以添加以下格式对官网菜单项打标签，给用户浏览提示： sites/demos/pc/menus.js
 ```ts
 meta: {
-    experimental: '3.2.0'
-    stable: '3.7.0'
-    deprecated: '3.12.0',
-    toBeRemove: '3.15.0'
+    experimental: '3.17.0'
   }
 ```
 
 
 ### 效果二：给组件页面以及组件API显示版本信息。
-[效果：deprecated组件](#deprecated-组件)
-[效果：deprecated api](#deprecated-api)
 
 在我们的每个组件的API文档下，添加以下属性，对组件进行版本的说明：examples/sites/demos/pc/app/[component]/webdoc/[component].js#metaData
 
