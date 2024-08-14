@@ -14,182 +14,76 @@ experimental（实验性的阶段）--> stable:(稳定性阶段) --> deprecated(
 #### API: 
 stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(被移除阶段)
 
-为了保证使用的方便和最小的心智负担，提供一个统一的配置方式如下：
+为了保证使用的方便和最小的心智负担，提供一个统一的配置方式，如下所示：
+
 ```ts
 type VersionString = '3.x.x' | '2.x.x'
 
 interface Meta {
+    // API属性不具备此声明周期
     experimental?: VersionString 
     stable?: VersionString 
     deprecated?: VersionString 
     toBeRemove?: VersionString 
   }
 ```
+根据组件或者属性的生命周期器，选择一个或者多个生命周期填写对应的版本号，下面以 `button` 组件为例分别展示三种使用场景。
 
 
-### 效果一：给官网目录的组件项打标签，显示组件维护的状态。
-在我们的官网菜单配置文件中，可以添加以下格式对官网菜单项打标签，给用户浏览提示： sites/demos/pc/menus.js
-```ts
-meta: {
-    experimental: '3.17.0'
-  }
-```
-
-
-### 效果二：给组件页面以及组件API显示版本信息。
-
-在我们的每个组件的API文档下，添加以下属性，对组件进行版本的说明：examples/sites/demos/pc/app/[component]/webdoc/[component].js#metaData
+### 场景一：给官网目录的组件项打标签，显示组件维护的状态（文件地址： `examples/sites/demos/pc/menus.js`）。
+例如 `3.12.0` 版本我们新增了一个按钮组件，并且还处于实验阶段的生命周期，于是我们可以在官网菜单配置文件中添加如下 `meta` 信息：
 
 ```ts
-enum STAGE {
-  experimental = 'experimental',
-  stable = 'stable',
-  deprecated = 'deprecated',
-  removed = 'removed'
-}
-
-interface IStageVersionMetaData {
-  version: string
-}
-
-interface IVersionMetaData {
-  [STAGE.experimental]?: IStageVersionMetaData | string
-  [STAGE.stable]?: IStageVersionMetaData | string
-  [STAGE.deprecated]?: IStageVersionMetaData | string
-  [STAGE.removed]?: IStageVersionMetaData | string
-}
-```
-这个 metaData 字段计划可能不止有版本信息，但对于本文实现的功能，只关注版本信息。
-
-
-### 实现：显示以上数据的组件
-
-透传给显示版本信息的组件选项：examples/sites/demos/pc/app/[component]/webdoc/[component].js#versionTipOption
-
-[组件的实现](https://github.com/opentiny/tiny-vue/blob/dev/examples/sites/src/views/components/VersionTip.vue)
-
-有几个比较常用的属性需要说明：
-
-1. tip
-
-如果声明了，会覆盖计算出的版本的描述信息。
-
-2. extendTip
-
-版本提示描述中额外的说明。
-
-
-## 使用例子
-
-### Beta版本
-
-```js
-// examples/sites/demos/pc/menus.js
-...
-{
-  'nameCn': '富文本',
-  'name': 'RichTextEditor',
-  'key': 'rich-text-editor',
-  'mark': {
-    'type': 'warning',
-    'text': 'Beta',
-  },
-}
-...
-// examples/sites/demos/pc/app/rich-text-editor/webdoc/rich-text-editor.js
-{
-...
-  metaData: {
-    experimental: '3.11.0'
-  },
-...
-}
-```
-![image](https://github.com/opentiny/tiny-vue/assets/104079404/74801f44-be61-46d9-9bb4-594ce3ae2815)
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/87850507-4360-46e1-af21-0d45d468ddc0)
-
-
-
-### 新版本
-
-```js
-// examples/sites/demos/pc/menus.js
-...
-{
-  'nameCn': '二维码',
-  'name': 'QrCode',
-  'key': 'qr-code',
-  'mark': {
-    'text': 'New'
+{ 
+'nameCn': '按钮', 
+'name': 'Button', 
+'key': 'button' 
+'meta': {
+    'experimental': '3.12.0'
   }
-},
-...
-// examples/sites/demos/pc/app/qr-code/webdoc/qr-code.js
-{
-...
-  metaData: {
-    stable: '3.12.0'
-  },
-  versionTipOption: {
-    stages: ['stable']
-  },
-...
 }
+
 ```
-这个示例为什么要加`stages: ['stable']`，因为单独的`metaData.stable`不能计算出当前是不是要作为新版本，还是已经是稳定版（默认）。
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/1cfb7e5c-53e0-43e0-8fdd-8b630dcad210)
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/e04002a5-1cd8-45a3-b575-0d5df2d8c5d4)
 
 
+### 场景二：给组件示例页面显示版本信息（文件地址： `examples/sites/demos/pc/app/button/webdoc/button.js`）。
 
-### Deprecated 组件
-```js
-// examples/sites/demos/pc/menus.js
-...
-{
-  'nameCn': '信用卡表单',
-  'name': 'CreditCardForm',
-  'key': 'credit-card-form',
-  'mark': {
-    'type': 'danger',
-    'text': 'Del'
-  }
-},
-...
-// examples/sites/demos/pc/app/credit-card-form/webdoc/credit-card-form.js
-{
-...
-  metaData: {
-    deprecated: '3.12.0',
-    removed: '3.15.0'
-  }
-...
-}
-```
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/21e26b33-a7bd-4e19-a811-8174d3e12dff)
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/fbc75b29-4975-4a38-a217-24de312435a9)
+如果配置了如下的 `meta` 信息，那么在官网 `button` 组件的示例顶部会有对应的提示效果UI。
 
-### Deprecated Api
-```js
-// examples/sites/demos/pc/app/credit-card-form/webdoc/credit-card-form.js#apis.props
-{
-...
-  name: 'background-image',
-  metaData: {
-    experimental: '3.6.0'
-    stable: '3.8.0',
-    deprecated: '3.12.0',
-    removed: '3.15.0'
+```ts
+export default {
+  column: '2',
+  owner: '',
+  meta: {
+    experimental: '3.12.0'
   },
-  versionTipOption: {
-    extendTip: {
-      'zh-CN': '建议使用 background 代替',
-      'en-US': 'xxx',
-    }
-  },
-...
+  demos: []
 }
 ```
 
-![图片](https://github.com/opentiny/tiny-vue/assets/104079404/ac5969ef-f27c-4f21-82d8-8cd2919da8a4)
+### 场景三：给组件API（props、events、slots）显示版本信息（文件地址： `examples/sites/demos/api/button.js`）。
+
+例如在 `3.12.0` 版本给 `button` 组件添加了 `disabled` 属性，那么可以进行如下配置：
+
+```ts
+ {
+   name: 'disabled',
+   type: 'boolean',
+   defaultValue: 'false',
+   meta: {
+       stable: '3.12.0'
+   }
+}
+```
+
+然后就可以在组件的API表格中看到提示效果
+
+
+
+
+
+
+
+
+
 
