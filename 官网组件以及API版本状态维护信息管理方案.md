@@ -43,7 +43,7 @@ interface Meta {
 ```
 
 
-### 场景二：给组件示例页面显示版本信息（文件地址： `examples/sites/demos/pc/app/button/webdoc/button.js`）。
+### 场景二：给组件示例页面顶部公告栏显示版本信息（文件地址： `examples/sites/demos/pc/app/button/webdoc/button.js`）。
 
 如果配置了如下的 `meta` 信息，那么在官网 `button` 组件的示例顶部会有对应的提示效果。
 
