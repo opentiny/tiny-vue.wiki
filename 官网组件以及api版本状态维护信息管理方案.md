@@ -20,14 +20,14 @@ stable:(新增就是稳定阶段) --> deprecated(弃用阶段) -->  toBeRemove(�
 type VersionString = '3.x.x' | '2.x.x'
 
 interface Meta {
-    // API属性不具备此声明周期
+    // API属性不具备此生命周期
     experimental?: VersionString 
     stable?: VersionString 
     deprecated?: VersionString 
     toBeRemove?: VersionString 
   }
 ```
-根据组件或者属性的生命周期器，选择一个或者多个生命周期填写对应的版本号，下面以 `button` 组件为例分别展示三种使用场景。
+根据组件或者属性的特性，选择一个或者多个生命周期填写对应的版本号，下面以 `button` 组件为例分别展示三种使用场景。
 
 
 ### 场景一：给官网目录的组件项打标签，显示组件维护的状态（文件地址： `examples/sites/demos/pc/menus.js`）。
@@ -48,7 +48,7 @@ interface Meta {
 
 ### 场景二：给组件示例页面显示版本信息（文件地址： `examples/sites/demos/pc/app/button/webdoc/button.js`）。
 
-如果配置了如下的 `meta` 信息，那么在官网 `button` 组件的示例顶部会有对应的提示效果UI。
+如果配置了如下的 `meta` 信息，那么在官网 `button` 组件的示例顶部会有对应的提示效果。
 
 ```ts
 export default {
@@ -76,7 +76,7 @@ export default {
 }
 ```
 
-然后就可以在组件的API表格中看到提示效果
+然后就可以在组件的API表格中看到提示效果。
 
 
 
