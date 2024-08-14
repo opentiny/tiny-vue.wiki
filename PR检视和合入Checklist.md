@@ -10,7 +10,7 @@
 - 每个PR都需要写明修改了哪些问题，新增了哪些特性之类的，不要写和业务相关的字段
 - E2E测试用例是否全部通过
 - 新组件和组件新特性，是否有破坏性变更，是否补充相关 api 和 demo 文档，是否补充E2E测试用例
-- 新组件/新API是否[标记版本信息](https://github.com/opentiny/tiny-vue/wiki/%E5%AE%98%E7%BD%91%E6%B7%BB%E5%8A%A0%E7%BB%84%E4%BB%B6%E6%97%A5%E8%90%BD%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF#Beta%E7%89%88%E6%9C%AC)
+- 新组件/新API是否[标记版本信息](https://github.com/opentiny/tiny-vue/wiki/%E5%AE%98%E7%BD%91%E7%BB%84%E4%BB%B6%E4%BB%A5%E5%8F%8AAPI%E7%89%88%E6%9C%AC%E7%8A%B6%E6%80%81%E7%BB%B4%E6%8A%A4%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%A1%88)
 - PR是否遵循单一职责原则，将影响面控制在单个组件中
 - 代码是否符合规范，通过ESLint检查
 - 如果是在当前工程中新建的分支，需要勾选在PR合入后删除该分支
