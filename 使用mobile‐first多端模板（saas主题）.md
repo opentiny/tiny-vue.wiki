@@ -1,8 +1,10 @@
-### 阅读并完成适配AUI步骤
+### 使用mobile-first多端模板（saas主题），需要按顺序完成以下步骤。
+### 1、阅读并完成适配AUI步骤
 
 [适配AUI文档](https://opentiny.design/tiny-vue-saas/zh-CN/smb-theme/docs/aui-adapter)
 
-### 使用全局切换，指定多端模板
+
+### 2、使用全局切换，指定多端模板
 
 在项目入口  src/main.js  文件中导入 Vue 依赖后，增加如下配置：
 
@@ -14,7 +16,7 @@ Vue.prototype.tiny_mode = { value: 'mobile-first' }
 app.config.globalProperties.tiny_mode = { value: 'mobile-first' }
 ```
 
-### 引入tainwind样式
+### 3、引入tainwind样式
 在项目根目录下新增一个`tailwind.config.js`文件以及一个`postcss.config.js`
 如项目配置了type: module，则需新增`tailwind.config.cjs`和`postcss.config.cjs`
 
