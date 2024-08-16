@@ -17,6 +17,12 @@ app.config.globalProperties.tiny_mode = { value: 'mobile-first' }
 ```
 
 ### 3、引入tainwind样式
+
+安装tailwind以及tailwind插件，命令行中输入以下命名：
+```
+npm i tailwindcss tailwindcss-vite-plugin --legacy-peer-deps
+```
+
 在项目根目录下新增一个`tailwind.config.js`文件以及一个`postcss.config.js`
 如项目配置了type: module，则需新增`tailwind.config.cjs`和`postcss.config.cjs`
 
