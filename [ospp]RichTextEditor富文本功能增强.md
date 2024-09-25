@@ -60,4 +60,23 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 9. 没法对选中的内容设置字号，现在是会整行设置字号
 
+10. 文本色和背景色，缺少常见颜色，目前只有一个色盘
+
+当前效果：
+![image](https://github.com/user-attachments/assets/49f57b74-af24-4ce2-b29a-c93f87050c89)
+
+
+参考语雀效果：
+![image](https://github.com/user-attachments/assets/ab42354d-95b9-4f6a-ac83-ca1b3d81c1a9)
+
+11. 上传的图片被挤压变形了
+
+![image](https://github.com/user-attachments/assets/025ab2fc-ddf6-477a-9194-8c33d5ae79fc)
+
+12. 上传的图片初始状态不应该有边框和用于拉伸的小矩形，应该是点击图片之后才出现
+
+![image](https://github.com/user-attachments/assets/b90252b2-e83d-4bdb-a927-7e0e2b07e280)
+
+13. 插入图片之后，富文本输入内容变得很卡，需要优化
+
 ## 后续优化点
