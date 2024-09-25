@@ -130,5 +130,9 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 ![image](https://github.com/user-attachments/assets/ab997f30-d6c7-4d30-ae20-ab9603e50edd)
 
+23. API文档编写不规范
+
+![image](https://github.com/user-attachments/assets/43df9c47-9e79-484c-88f3-0095ee1e3229)
+
 
 ## 后续优化点
