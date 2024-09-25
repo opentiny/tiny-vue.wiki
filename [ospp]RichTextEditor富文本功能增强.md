@@ -96,5 +96,25 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 ![image](https://github.com/user-attachments/assets/22df40ef-332f-4454-8022-56620d85b574)
 
+17. 表格横向滚动后，样式不好看
+
+![image](https://github.com/user-attachments/assets/3468236c-0df1-465c-b050-7ae6d5439f4b)
+
+18. 斜杆菜单样式有点丑，并且没有分类，全部平铺在一起了，体验不好
+
+![image](https://github.com/user-attachments/assets/d0a402b3-6070-437c-9152-731806c4f848)
+
+参考语雀效果：
+
+![image](https://github.com/user-attachments/assets/5092977f-0225-4fa7-ab2f-4659dd0d5367)
+
+19. 斜杆菜单搜索功能不正常，目前是需要光标移开之后再移回来才能搜索
+
+另外就是我本来就要输入字符 `/sss`，但是光标移到sss后面出现暂无选项，体验不太好，搜不到就不显示下拉框就行了
+
+![image](https://github.com/user-attachments/assets/0cc197e2-b272-41f8-acc8-0ab7c65fdce6)
+
+![image](https://github.com/user-attachments/assets/abb5f7f6-0b02-4d61-9208-3062f56eb796)
+
 
 ## 后续优化点
