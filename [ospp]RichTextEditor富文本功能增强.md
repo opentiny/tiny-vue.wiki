@@ -52,4 +52,12 @@ pnpm site
 
 7. 工具栏按钮取消超链接不需要，因为超链接再次点击就是取消超链接，功能上存在重复
 
+8. 工具栏中的下拉列表（包括标题、字号、行距等）不好看，建议参考TinyVue组件的Select进行优化
+
+![image](https://github.com/user-attachments/assets/b57203cf-fa4e-4214-964c-b89169d2f958)
+
+Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
+
+9. 没法对选中的内容设置字号，现在是会整行设置字号
+
 ## 后续优化点
