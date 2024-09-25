@@ -118,4 +118,11 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 20. 斜杆菜单的demo没有演示 Component 可选值的用法
 
+21. 表格气泡菜单，每次点击鼠标移动光标位置，都会消失又出现，体验不好
+
+建议表格气泡菜单放到表格上放固定不动，或者增加表格右键菜单进行操作
+
+![image](https://github.com/user-attachments/assets/c4ad1d79-3ba6-4a35-9675-5314d9a93755)
+
+
 ## 后续优化点
