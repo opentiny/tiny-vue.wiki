@@ -48,5 +48,8 @@ pnpm site
 
 ![image](https://github.com/user-attachments/assets/6778b9f1-ee15-4a69-a48b-257ebccdf818)
 
+6. 鼠标移到工具栏按钮上，缺少文字提示
+
+
 
 ## 后续优化点
