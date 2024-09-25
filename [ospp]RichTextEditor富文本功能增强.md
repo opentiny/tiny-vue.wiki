@@ -88,6 +88,13 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 参考语雀效果：
 ![image](https://github.com/user-attachments/assets/24d0d228-48b6-40ca-8406-ba71e07eb92b)
 
+15. 表格气泡菜单位置不对
+
+![image](https://github.com/user-attachments/assets/2bf8d9d2-5737-4f8a-80b5-38dda5920a1c)
+
+16. 设置表格单元格背景色的图标不对
+
+![image](https://github.com/user-attachments/assets/22df40ef-332f-4454-8022-56620d85b574)
 
 
 ## 后续优化点
