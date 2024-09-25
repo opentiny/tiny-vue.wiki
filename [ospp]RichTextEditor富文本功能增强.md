@@ -124,5 +124,11 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 ![image](https://github.com/user-attachments/assets/c4ad1d79-3ba6-4a35-9675-5314d9a93755)
 
+22. 协同编辑demo，编辑器里的内容有点乱，显得很不正式，建议规范一些
+
+比如使用 TinyVue README 的 介绍文案：https://github.com/opentiny/tiny-vue/blob/dev/README.zh-CN.md
+
+![image](https://github.com/user-attachments/assets/ab997f30-d6c7-4d30-ae20-ab9603e50edd)
+
 
 ## 后续优化点
