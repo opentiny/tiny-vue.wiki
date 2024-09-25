@@ -79,4 +79,15 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 13. 插入图片之后，富文本输入内容变得很卡，需要优化
 
+14. 插入表格的体验不好，并且最多插入4x4的表格，不太方便，建议优化成动态变化的形式，最多可以插入10x10的表格，然后单元格的正方形缩小一点
+
+现在的效果：
+![image](https://github.com/user-attachments/assets/5974be07-f035-44a6-a368-15cf1b8641fe)
+
+
+参考语雀效果：
+![image](https://github.com/user-attachments/assets/24d0d228-48b6-40ca-8406-ba71e07eb92b)
+
+
+
 ## 后续优化点
