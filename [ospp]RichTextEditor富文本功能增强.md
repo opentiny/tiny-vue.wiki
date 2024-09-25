@@ -116,5 +116,6 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 ![image](https://github.com/user-attachments/assets/abb5f7f6-0b02-4d61-9208-3062f56eb796)
 
+20. 斜杆菜单的demo没有演示 Component 可选值的用法
 
 ## 后续优化点
