@@ -86,5 +86,22 @@ docker pull node:alpine
 docker pull node:lts
 ```
 
+后端启动成功！
+
+```
+$ docker compose up -d
+[+] Running 3/3
+ ⠿ Container nestjs-redis-1  Running                                                            0.0s
+ ⠿ Container nestjs-mysql-1  Started                                                            0.4s
+ ⠿ Container nestjs-back-1   Started                                                            0.8s
+```
+
+web 目录启动前端：
+
+```
+npm i
+npm start
+```
+
 ## 问题
 
