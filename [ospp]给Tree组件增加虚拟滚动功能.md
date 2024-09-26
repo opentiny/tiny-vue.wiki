@@ -20,6 +20,16 @@ pnpm site
 6. E2E测试用例
 7. API/Demo文档
 
+## 发布 alpha 版本验证
+
+在 Vite+Vue3+TinyVue 和 Webpack(VueCLI)+Vue2+TinyVue 项目中安装和使用。
+
+执行命令：
+```
+pnpm build:ui virtual-scroll
+```
+可以构建 virtual-scroll 组件的产物（tree组件同理），产物地址在 packages/dist2(vue2版本) 和 packages/dist3(vue3版本) 两个目录下。
+
 ## 问题
 
 ## 后续优化点
