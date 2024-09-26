@@ -30,6 +30,8 @@ pnpm build:ui virtual-scroll
 ```
 可以构建 virtual-scroll 组件的产物（tree组件同理），产物地址在 packages/dist2(vue2版本) 和 packages/dist3(vue3版本) 两个目录下。
 
+发包之前可以将 `@opentiny/vue-virtual-scroll` 改成 `@yourname/vue-virtual-scroll`，再到 `dist3/@yourname/vue-virtual-scroll` 下执行：`npm publish --access public`进行发布。
+
 ## 问题
 
 ## 后续优化点
