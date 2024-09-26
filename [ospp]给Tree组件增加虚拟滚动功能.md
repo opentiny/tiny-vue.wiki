@@ -40,6 +40,15 @@ pnpm build:ui virtual-scroll
 
 ![image](https://github.com/user-attachments/assets/c1f9589c-b317-45f0-8a1c-1d97bd4c9c2d)
 
+2. API 文档书写不符合规范
+
+![image](https://github.com/user-attachments/assets/46fd65f7-a434-4250-963e-eadedc73f87c)
+
+
+3. demo 中的 style 样式需要控制影响范围
+
+![image](https://github.com/user-attachments/assets/43307c1a-a246-4012-a083-9f2b62e7eeec)
+
 
 ## 后续优化点
 
