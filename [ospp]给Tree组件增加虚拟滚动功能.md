@@ -1,6 +1,6 @@
 任务清单：https://github.com/orgs/opentiny/projects/5
 
-## 启动和验证
+## 本地启动和验证
 
 ```
 git clone git@github.com:opentiny/tiny-vue.git
