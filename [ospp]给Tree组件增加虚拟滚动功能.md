@@ -34,6 +34,13 @@ pnpm build:ui virtual-scroll
 
 ## 问题
 
+1. 发布virtual-scroll的npm包之后，无法在Vite+Vue3项目中使用
+
+已发布npm包：`@kagol/vue-virtual-scroll`，在Vite+Vue3项目中安装这个包，然后拷贝virtual-scroll第一个demo进行使用，npm run dev 存在报错。
+
+![image](https://github.com/user-attachments/assets/c1f9589c-b317-45f0-8a1c-1d97bd4c9c2d)
+
+
 ## 后续优化点
 
 
