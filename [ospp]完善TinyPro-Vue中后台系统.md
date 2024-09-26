@@ -22,6 +22,8 @@ git checkout ospp-2024/001-vue-pro-enhancement
 vi ~/.bash_profile
 
 export TINY_SCOPE=gaonengwww
+
+echo $TINY_SCOPE
 ```
 
 ```
