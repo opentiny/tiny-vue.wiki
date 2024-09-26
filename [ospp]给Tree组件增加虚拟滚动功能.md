@@ -32,6 +32,12 @@ pnpm build:ui virtual-scroll
 
 发包之前可以将 `@opentiny/vue-virtual-scroll` 改成 `@yourname/vue-virtual-scroll`，再到 `dist3/@yourname/vue-virtual-scroll` 下执行：`npm publish --access public`进行发布。
 
+virtual-scroll 组件依赖了 vue-renderless / vue-theme 两个包，需要在 package.json 中声明这两个包的依赖（目前缺失 vue-theme 的依赖）
+
+发测试包进行验证时，需要同时修改 `@opentiny/vue-renderless` 为 `@yourname/vue-renderless`，修改 `@opentiny/vue-theme` 为 `@yourname/vue-theme`。
+
+renderless 和 theme 发包指南参考：[TinyVue构建发包指南](https://github.com/opentiny/tiny-vue/wiki/TinyVue-%E6%9E%84%E5%BB%BA%E5%8F%91%E5%B8%83%E6%8C%87%E5%8D%97)
+
 ## 问题
 
 1. 发布virtual-scroll的npm包之后，无法在Vite+Vue3项目中使用
