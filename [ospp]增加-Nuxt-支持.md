@@ -28,3 +28,15 @@ pnpm dev:nuxt
 发布 @opentiny/nuxt 测试包，并在 Nuxt3 项目中安装和使用 TinyVue。
 
 ## 问题
+
+1. dev:nuxt 无法本地启动进行验证
+
+2. 没有 @opentiny/nuxt 构建脚本，无法发测试包进行验证
+
+3. 文档缺失，目前只有一个 README.md 用户使用文档
+
+缺失：
+- 面向贡献者的本地启动和联调文档
+- 面向维护者的构建发包文档
+
+
