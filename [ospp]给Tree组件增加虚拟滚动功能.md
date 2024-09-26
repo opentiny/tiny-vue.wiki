@@ -9,7 +9,7 @@ pnpm i --registry=https://registry.npmmirror.com
 pnpm site
 ```
 
-访问：http://localhost:3101/，进入 Tree 组件的 demo。
+访问：[http://localhost:3101/](http://localhost:3101/)，进入 VirtualScroll 和 Tree 组件的 demo。
 
 验证功能点：
 1. 封装通用的 VirtualScroll 虚拟滚动组件
