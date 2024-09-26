@@ -41,6 +41,20 @@ tiny init pro
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/06c43f70-6c44-43b2-b681-7a2780f50765">
 
+安装 MySQL：
+
+```
+vi ~/.bash_profile
+source ~/.bash_profile
+```
+
+```
+# mysql
+export PATH=${PATH}:/usr/local/mysql/bin
+# 快速启动、结束MySQL服务, 可以使用alias命令
+alias mysqlstart='sudo /usr/local/mysql/support-files/mysql.server start'
+alias mysqlstop='sudo /usr/local/mysql/support-files/mysql.server stop'
+```
 
 ## 问题
 
