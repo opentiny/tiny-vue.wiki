@@ -27,6 +27,14 @@ pnpm site
 
 在 Vite+Vue3+TinyVue 和 Webpack(VueCLI)+Vue2+TinyVue 项目中安装和使用。
 
+执行命令：
+```
+pnpm build:ui rixh-text-editor
+```
+可以构建 rich-text-editor 组件的产物，产物地址在 packages/dist2(vue2版本) 和 packages/dist3(vue3版本) 两个目录下。
+
+但是构建出来的 @opentiny/vue-rich-text-editor 软件包，依赖了 @opentiny/tiny-tiptap，但是 @opentiny/tiny-tiptap 又无法发包，将导致用户无法使用 @opentiny/vue-rich-text-editor。
+
 > 目前 tiny-tiptap 缺失构建脚本，无法单独发包，需要优先完善 tiny-tiptap 构建脚本，走通发包流程。
 
 ## 问题
