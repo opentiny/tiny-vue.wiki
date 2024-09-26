@@ -103,5 +103,34 @@ npm i
 npm start
 ```
 
+.env
+
+```
+DATABASE_HOST = 'mysql'
+DATABASE_PORT = 3306
+DATABASE_USERNAME = 'root'
+DATABASE_PASSWORD = 'root'
+DATABASE_NAME = 'ospp-nest'
+DATABASE_SYNCHRONIZE = true
+DATABASE_AUTOLOADENTITIES = true
+AUTH_SECRET = 'secret'
+REDIS_SECONDS = 7200
+REDIS_HOST = 'redis'
+REDIS_PORT = 6379
+EXPIRES_IN = '2h'
+PAGINATION_PAGE = 1
+PAGINATION_LIMIT = 10
+```
+
+`docker ps` 三个容器的状态都是 Up，就说明成功了！
+
+```
+$ docker ps
+CONTAINER ID   IMAGE         COMMAND                  CREATED              STATUS              PORTS                               NAMES
+1f019e3a08ac   nestjs-back   "docker-entrypoint.s…"   About a minute ago   Up About a minute   0.0.0.0:3000->3000/tcp              nestjs-back-1
+84f52a16b5bc   redis         "docker-entrypoint.s…"   12 minutes ago       Up 12 minutes       0.0.0.0:6379->6379/tcp              nestjs-redis-1
+1c62dbd069a8   mysql:8       "docker-entrypoint.s…"   12 minutes ago       Up 11 minutes       0.0.0.0:3306->3306/tcp, 33060/tcp   nestjs-mysql-1
+```
+
 ## 问题
 
