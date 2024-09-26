@@ -27,6 +27,8 @@ pnpm site
 
 在 Vite+Vue3+TinyVue 和 Webpack(VueCLI)+Vue2+TinyVue 项目中安装和使用。
 
+> 目前 tiny-tiptap 缺失构建脚本，无法单独发包，需要优先完善 tiny-tiptap 构建脚本，走通发包流程。
+
 ## 问题
 
 1. 默认情况下，不应该开启选中文本之后的气泡菜单功能，参考Demo【基本用法】
@@ -136,3 +138,8 @@ Select: https://opentiny.design/tiny-vue/zh-CN/smb-theme/components/select
 
 
 ## 后续优化点
+
+优先级高：
+1. 补充 tiny-tiptap 构建脚本，走通 @openitny/tiny-tiptap 发包流程
+
+
