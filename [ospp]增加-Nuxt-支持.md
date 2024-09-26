@@ -11,6 +11,11 @@ pnpm dev:nuxt
 
 访问：[http://localhost:3000/](http://localhost:3000/)。
 
+无法访问，页面报错。
+
+<img width="1974" alt="image" src="https://github.com/user-attachments/assets/90be2a4b-e354-4b4b-8f8f-36a0237fe446">
+
+
 验证功能点：
 1. 增加tiny-vue-nuxt模块
 2. 改造TinyVue代码，以适应Nuxt环境
