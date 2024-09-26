@@ -31,5 +31,8 @@ tiny init pro
 
 选择 Nest.js
 
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/06c43f70-6c44-43b2-b681-7a2780f50765">
+
+
 ## 问题
 
