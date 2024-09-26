@@ -19,6 +19,12 @@ git checkout ospp-2024/001-vue-pro-enhancement
 配置环境变量：TINY_SCOPE=gaonengwww
 
 ```
+vi ~/.bash_profile
+
+export TINY_SCOPE=gaonengwww
+```
+
+```
 tiny init pro
 ```
 
