@@ -19,9 +19,15 @@ git checkout ospp-2024/001-vue-pro-enhancement
 配置环境变量：TINY_SCOPE=gaonengwww
 
 ```
-rm -rf ~/.tiny
 tiny init pro
 ```
+
+正常应该提示：
+```
+[core-module]: 本地尚未安装 @gaonengwww/tiny-toolkit-pro ,正在执行自动安装...
+```
+
+> 不生效可以执行命令：rm -rf ~/.tiny
 
 选择 Nest.js
 
