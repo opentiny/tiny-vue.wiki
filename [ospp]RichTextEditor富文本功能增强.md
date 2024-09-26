@@ -37,6 +37,8 @@ pnpm build:ui rixh-text-editor
 
 > 目前 tiny-tiptap 缺失构建脚本，无法单独发包，需要优先完善 tiny-tiptap 构建脚本，走通发包流程。
 
+验证时，可以将 @opentiny 这个 scope 替换成自己的名字，比如 `@kagol/tiny-tiptap` / `@kagol/vue-rich-text-editor`，然后发布到 npmjs，进行验证。
+
 ## 问题
 
 1. 默认情况下，不应该开启选中文本之后的气泡菜单功能，参考Demo【基本用法】
