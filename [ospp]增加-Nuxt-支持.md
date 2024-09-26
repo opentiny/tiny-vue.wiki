@@ -25,7 +25,11 @@ pnpm dev:nuxt
 
 ## 发布 alpha 版本验证
 
-发布 @opentiny/nuxt 测试包，并在 Nuxt3 项目中安装和使用 TinyVue。
+发布 @opentiny/vue 和 @opentiny/nuxt 测试包（把 @opentiny 换成 @yourname），并在 Nuxt3 项目中安装和使用 TinyVue。
+
+```
+npx nuxi@latest init nuxt-demo-tiny-vue
+```
 
 ## 问题
 
