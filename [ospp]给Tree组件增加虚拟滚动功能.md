@@ -49,6 +49,17 @@ pnpm build:ui virtual-scroll
 
 ![image](https://github.com/user-attachments/assets/43307c1a-a246-4012-a083-9f2b62e7eeec)
 
+4. demo【滚动指定索引项目】不美观，体验不好
+
+输入框和按钮之间应该有一定的间距，不需要居中，居左即可。
+
+按照以下格式会好一些：
+滚动到 tiny-numeric tiny-button(确定)
+
+或者直接输入框内容一变化就直接触发滚动，不需要再点按钮，这样体验会好一些
+
+![image](https://github.com/user-attachments/assets/f3b46a1d-14fc-428b-94e7-9ab28e9b1f77)
+
 
 ## 后续优化点
 
