@@ -56,5 +56,35 @@ alias mysqlstart='sudo /usr/local/mysql/support-files/mysql.server start'
 alias mysqlstop='sudo /usr/local/mysql/support-files/mysql.server stop'
 ```
 
+nestJs 目录执行：
+```
+docker compose up -d
+```
+
+报以下错：
+
+```
+ => [internal] load build definition from dockerfile                                                                                                                                                                              0.2s
+ => => transferring dockerfile: 32B                                                                                                                                                                                               0.0s
+ => [internal] load .dockerignore                                                                                                                                                                                                 0.1s
+ => => transferring context: 34B                                                                                                                                                                                                  0.0s
+ => ERROR [internal] load metadata for docker.io/library/node:alpine                                                                                                                                                             32.5s
+ => ERROR [internal] load metadata for docker.io/library/node:lts                                                                                                                                                                63.1s
+------
+ > [internal] load metadata for docker.io/library/node:alpine:
+------
+------
+ > [internal] load metadata for docker.io/library/node:lts:
+------
+failed to solve: rpc error: code = Unknown desc = failed to solve with frontend dockerfile.v0: failed to create LLB definition: failed to authorize: rpc error: code = DeadlineExceeded desc = failed to fetch anonymous token: Get "https://auth.docker.io/token?scope=repository%3Alibrary%2Fnode%3Apull&service=registry.docker.io": dial tcp 159.65.107.38:443: i/o timeout
+```
+
+执行：
+
+```
+docker pull node:alpine
+docker pull node:lts
+```
+
 ## 问题
 
