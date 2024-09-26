@@ -37,7 +37,7 @@ pnpm build:ui rixh-text-editor
 
 > 目前 tiny-tiptap 缺失构建脚本，无法单独发包，需要优先完善 tiny-tiptap 构建脚本，走通发包流程。
 
-验证时，可以将 @opentiny 这个 scope 替换成自己的名字，比如 `@kagol/tiny-tiptap` / `@kagol/vue-rich-text-editor`，然后发布到 npmjs，进行验证。
+验证时，可以将 @opentiny 这个 scope 替换成自己的名字，比如 `@kagol/tiny-tiptap` / `@kagol/vue-rich-text-editor`，然后发布到 npmjs，进行验证，确保发布到 npmjs 之后的包没有问题。
 
 ## 问题
 
