@@ -9,7 +9,7 @@ pnpm i --registry=https://registry.npmmirror.com
 pnpm site
 ```
 
-访问：http://localhost:3101/，进入 RichTextEditor 组件的 demo。
+访问：[http://localhost:3101/](http://localhost:3101/)，进入 RichTextEditor 组件的 demo。
 
 验证功能点：
 - 工具栏
