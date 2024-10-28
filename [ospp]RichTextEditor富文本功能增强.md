@@ -29,7 +29,7 @@ pnpm site
 
 执行命令：
 ```
-pnpm build:ui rixh-text-editor
+pnpm build:ui rich-text-editor
 ```
 可以构建 rich-text-editor 组件的产物，产物地址在 packages/dist2(vue2版本) 和 packages/dist3(vue3版本) 两个目录下。
 
