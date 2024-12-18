@@ -1,7 +1,10 @@
 ## 目前还未支持nuxt3组件列表：
 1、file-upload (streamsaver第三方包不支持ssr)
+
 2、pop-upload (streamsaver第三方包不支持ssr)
+
 3、所有的chart组件（echarts不支持ssr）
+
 4、mindMap
 
 任务清单：https://github.com/orgs/opentiny/projects/8/
