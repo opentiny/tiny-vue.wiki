@@ -7,9 +7,18 @@
 * 使用github-action跑通所有测试用例(https://github.com/opentiny/tiny-vue/actions/workflows/test-e2e-all.yml)
 * 排查和修复报错的测试用例
 
-## 三、发布测试包，构建测试官网
+## 三、发布测试包，构建测试官网，跑通测试官网所有e2e测试用例
+### 1、发布所有测试包
+* 发布所有测试包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml
 * 排查和修复发布测试包发现的组件库发布问题
+### 2、如果需要发补丁包可以使用如下流水线
+* 组件补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-ui-publish-alpha.yml
+* renderless、theme补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-renderless-theme-publish-alpha.yml
+* 排查和修复发布测试包发现的组件库发布问题
+### 2、构建发布测试官网，并跑通所有测试用例
+* 测试官网构建发布流水线：https://github.com/opentiny/tiny-vue-web-doc/actions/workflows/auto-deploy-site.yml
 * 排查和修复发布测试官网中发现的构建问题
+* 排查和修复所有未通过的e2e测试用例
 
 ## 四、所有问题都修复后,打tag并自动发布正式包和生成releaseNote
 * git tag -a v3.21.0 -m '发布3.21.0版本'  生成tag
