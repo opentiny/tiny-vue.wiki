@@ -4,7 +4,7 @@
 * 拉取release-3.x.0分支
 
 ## 二、需要跑通所有的e2e测试用例
-* 使用github-action跑通所有测试用例(https://github.com/opentiny/tiny-vue/actions/workflows/test-e2e-all.yml)
+* 使用github-action跑通所有测试用例：https://github.com/opentiny/tiny-vue/actions/workflows/test-e2e-all.yml
 * 排查和修复报错的测试用例
 
 ## 三、发布测试包，构建测试官网，跑通测试官网所有e2e测试用例
