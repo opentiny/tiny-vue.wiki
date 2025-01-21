@@ -16,6 +16,7 @@
 * renderless、theme补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-renderless-theme-publish-alpha.yml
 * 排查和修复发布测试包发现的组件库发布问题
 ### 3、构建发布测试官网，并跑通所有测试用例
+* 发布测试vue-docs包：
 * 测试官网构建发布流水线：https://github.com/opentiny/tiny-vue-web-doc/actions/workflows/auto-deploy-site.yml
 * 排查和修复发布测试官网中发现的构建问题
 * 排查和修复所有未通过的e2e测试用例
