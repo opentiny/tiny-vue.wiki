@@ -19,6 +19,7 @@
 - [样式开发指南1、主题变量的命名规则](https://github.com/opentiny/tiny-vue/wiki/%E6%A0%B7%E5%BC%8F%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%971%E3%80%81%E4%B8%BB%E9%A2%98%E5%8F%98%E9%87%8F%E7%9A%84%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99)
 - [样式开发指南2、index.less的编写注意事项](https://github.com/opentiny/tiny-vue/wiki/%E6%A0%B7%E5%BC%8F%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%972%E3%80%81index.less%E7%9A%84%E7%BC%96%E5%86%99%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 - [组件 demo 和 api 文档编写规范](https://github.com/opentiny/tiny-vue/wiki/%E7%BB%84%E4%BB%B6-demo-%E5%92%8C--api-%E6%96%87%E6%A1%A3%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83)
+- [如何给 TinyVue 增加新图标](https://github.com/opentiny/tiny-vue/wiki/%E5%A6%82%E4%BD%95%E7%BB%99-TinyVue-%E5%A2%9E%E5%8A%A0%E6%96%B0%E5%9B%BE%E6%A0%87)
 
 ## 构建/发布指南
 
