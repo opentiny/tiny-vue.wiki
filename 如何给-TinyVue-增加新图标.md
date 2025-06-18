@@ -4,7 +4,7 @@
 - `packages/vue-icon/index.ts`
 - `packages/vue-icon/src/my-icon/index.ts`
 
-只写 pc 模板的代码，saas 的通过以下脚本自动生成。
+只写 pc 模板的代码，saas 的通过以下脚本自动生成（生成 `vue-icon-saas/index.ts` 中的代码）。
 
 ```bash
 pnpm create:icon-saas
