@@ -16,7 +16,15 @@ pnpm install:browser
 ```
 或者参考Playwright官网：[浏览器安装教程](https://playwright.dev/docs/browsers#install-browsers)，[使用浏览器 channels](https://playwright.dev/docs/browsers#google-chrome--microsoft-edge)
 
-3. 安装vscode插件（推荐）
+3. 本地启动项目
+
+```bash
+pnpm site
+```
+
+成功启动之后，会开启 3031 端口，Playwright 会访问 [http://localhost:3031](http://localhost:3031) 的页面。
+
+4. 安装vscode插件（推荐）
 
 推荐给vscode安装拓展：[Playwright Test for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright)，方便开发时使用。
 
