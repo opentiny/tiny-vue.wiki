@@ -10,11 +10,11 @@
 ## 三、发布测试包，构建测试官网，跑通测试官网所有e2e测试用例
 ### 1、发布所有测试包
 * 使用正则搜索批量替换版本号 `"version": "3.25.\d{1,2}"`，合入`dev`分支后，发布测试包
-* 发布所有测试包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml
+* 发布所有测试包流水线（组件、vue-docs、theme、renderless等）：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml
 * 排查和修复发布测试包发现的组件库发布问题
 ### 2、如果需要发补丁包可以使用如下流水线
 * 组件补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-ui-publish-alpha.yml
-* renderless、theme补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-renderless-theme-publish-alpha.yml
+* renderless、theme、vue-docs补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-renderless-theme-publish-alpha.yml
 * 排查和修复发布测试包发现的组件库发布问题
 ### 3、构建发布测试官网，并跑通所有测试用例
 * 发布测试vue-docs包：
@@ -23,8 +23,9 @@
 * 排查和修复所有未通过的e2e测试用例
 
 ## 四、所有问题都修复后,打tag并自动发布正式包和生成releaseNote
-* git tag -a v3.21.0 -m '发布3.21.0版本'  生成tag
-* git push origin v3.21.0
+* 使用dev分支拉取release分支`release-3.25.0` 并打tag
+* 执行命令`git tag -a v3.25.0 -m '发布3.25.0版本'`  生成tag
+* 执行命令`git push origin v3.25.0` 推送tag
 * 执行完前两步后会自动触发自动发布脚本：https://github.com/opentiny/tiny-vue/actions/workflows/auto-all-publish.yml
 
 ## 五、发布TinyVue正式官网
