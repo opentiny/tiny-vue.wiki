@@ -29,7 +29,26 @@
 * 执行完前两步后会自动触发自动发布脚本：https://github.com/opentiny/tiny-vue/actions/workflows/auto-all-publish.yml
 
 ## 五、发布TinyVue正式官网
-* 将对应版本生成的releaseNote复制到官网更新日志： https://github.com/opentiny/tiny-vue/tags
+* 将对应版本生成的releaseNote复制到官网更新日志`changelog.md` `changelog-en.md`： https://github.com/opentiny/tiny-vue/tags
+* 删除最旧版本的更新日志信息，仅保留三个版本。
+* 更新playground组件版本。
+```
+- const VERSION = 'tiny-vue-version-3.24'
++ const VERSION = 'tiny-vue-version-3.25'
+const NOTIFY_KEY = 'tiny-vue-playground-notify'
+const LAYOUT = 'playground-layout'
+const LAYOUT_REVERSE = 'playground-layout-reverse'
+
+const searchObj = new URLSearchParams(location.search)
+const tinyMode = searchObj.get('mode')
+const tinyTheme = searchObj.get('theme')
+const isMobileFirst = tinyMode === 'mobile-first'
+const isSaas = tinyTheme === 'saas'
+const isPreview = searchObj.get('openMode') === 'preview' // 是否多端弹窗预览
+
+- const versions = ['3.24', '3.23', '3.22']
++ const versions = ['3.25', '3.24', '3.23']
+```
 * 等TinyVue包都入库后发布正式官网
 
 ## 六、后续正式包补丁版本发布
