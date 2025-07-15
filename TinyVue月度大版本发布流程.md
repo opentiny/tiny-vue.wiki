@@ -29,7 +29,7 @@
 * 执行完前两步后会自动触发自动发布脚本：https://github.com/opentiny/tiny-vue/actions/workflows/auto-all-publish.yml
 
 ## 五、发布TinyVue正式官网
-* 将生成的releaseNote复制到官网更新日志
+* 将对应版本生成的releaseNote复制到官网更新日志： https://github.com/opentiny/tiny-vue/tags
 * 等TinyVue包都入库后发布正式官网
 
 ## 六、后续正式包补丁版本发布
