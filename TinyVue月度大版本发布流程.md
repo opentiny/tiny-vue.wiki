@@ -9,8 +9,8 @@
 
 ## 三、发布测试包，构建测试官网，跑通测试官网所有e2e测试用例
 ### 1、发布所有测试包
-* 使用正则搜索批量替换版本号 `"version": "3.25.\d{1,2}"`，合入`dev`分支后，发布测试包
-* 发布所有测试包流水线（组件、vue-docs、theme、renderless等）：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml
+* 使用正则搜索批量替换版本号 `"version": "3.25.\d{1,2}"`，替换为3.26.0,  合入`dev`分支后，发布测试包
+* 发布所有测试包流水线（组件、vue-docs、theme、renderless等）：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml 
 * 排查和修复发布测试包发现的组件库发布问题
 ### 2、如果需要发补丁包可以使用如下流水线
 * 组件补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-ui-publish-alpha.yml
