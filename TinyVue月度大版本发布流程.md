@@ -19,8 +19,10 @@
 ### 3、构建发布测试官网，并跑通所有测试用例
 * 修复完成相关问题后，重新发布最新vue-docs包（若无相关修改可无需更新）后发布测试官网：
 * 测试官网构建发布流水线：https://github.com/opentiny/tiny-vue-web-doc/actions/workflows/auto-deploy-site.yml
-* 排查和修复发布测试官网中发现的构建问题. （在线测试官网: https://opentiny.github.io/tiny-vue-web-doc， 随便点击浏览是否正常）
-* 排查和修复所有未通过的e2e测试用例. （回到步骤2地址，打开E2E Test All， 从右上Run workflow时，复制测试官网地址进去后测试。）
+* 排查和修复发布测试官网中发现的构建问题. 
+     （在线测试官网: https://opentiny.github.io/tiny-vue-web-doc， 随便点击浏览是否正常）
+* 排查和修复所有未通过的e2e测试用例. 
+      （回到步骤2地址，打开E2E Test All， 从右上Run workflow时，复制测试官网地址进去后测试。）
 
 ## 四、所有问题都修复后,打tag并自动发布正式包和生成releaseNote
 * 使用dev分支拉取release分支`release-3.25.0` 并打tag
