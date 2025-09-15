@@ -30,7 +30,7 @@
 
 ## 五、发布TinyVue正式官网
 * 将对应版本生成的releaseNote复制到官网更新日志`changelog.md` `changelog-en.md`： https://github.com/opentiny/tiny-vue/tags
-* 删除最旧版本的更新日志信息，仅保留三个版本。
+* 删除最旧版本的更新日志信息，仅保留三个版本。  推送到release分支上，再同步回dev分支。
 * 更新playground组件版本。
 ```javascript
 - const VERSION = 'tiny-vue-version-3.24'
