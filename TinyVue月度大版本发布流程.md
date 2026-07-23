@@ -1,7 +1,7 @@
 ## 一、先确定需要发布版本的内容范围
 * 确定本次版本需要发布哪些新特性
 * 确定本次版本需要修复的bug范围
-* 拉取release-3.x.0分支
+* 拉取release-3.x.0分支   ----------实际操作时，建议先跑完 **二、 三** 之后，再拉release分支
 
 ## 二、需要跑通所有的e2e测试用例
 * 使用github-action跑通所有测试用例：https://github.com/opentiny/tiny-vue/actions/workflows/test-e2e-all.yml
