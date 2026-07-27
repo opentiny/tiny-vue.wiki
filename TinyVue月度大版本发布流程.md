@@ -11,15 +11,16 @@
 ### 1、发布所有测试包
 * 使用正则搜索批量替换版本号 `"version": "3.25.\d{1,2}"`，替换为3.26.0,  合入`dev`分支后，发布测试包。 【vue-docs也要升版本号】
 * 发布所有测试包流水线（组件、vue-docs、theme、renderless等）：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-all-publish-alpha.yml 
-* 排查和修复发布测试包发现的组件库发布问题
+* 排查和修复发布测试包发现的组件库发布问题, 通过：https://opentiny.github.io/tiny-vue/zh-CN/os-theme/overview ，仅证明**源码发的官网**没问题。
+这个是最新的
 ### 2、如果需要发补丁包可以使用如下流水线
 * 组件补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-ui-publish-alpha.yml
 * renderless、theme、vue-docs补丁包流水线：https://github.com/opentiny/tiny-vue/actions/workflows/dispatch-renderless-theme-publish-alpha.yml
 * 排查和修复发布测试包发现的组件库发布问题
 ### 3、构建发布测试官网，并跑通所有测试用例
 * 修复完成相关问题后，重新发布最新vue-docs包（若无相关修改可无需更新）后发布测试官网：
-* 测试官网构建发布流水线：https://github.com/opentiny/tiny-vue-web-doc/actions/workflows/auto-deploy-site.yml
-* 排查和修复发布测试官网中发现的构建问题. （在线测试官网: https://opentiny.github.io/tiny-vue-web-doc， 随便点击浏览是否正常）
+* 测试官网web-doc构建发布流水线：https://github.com/opentiny/tiny-vue-web-doc/actions/workflows/auto-deploy-site.yml
+* 排查和修复发布测试官网中发现的构建问题. （在线测试官网: https://opentiny.github.io/tiny-vue-web-doc， 随便点击浏览是否正常），证明**发的alpha包**没问题
 * 排查和修复所有未通过的e2e测试用例. （回到步骤2地址，打开E2E Test All， 从右上Run workflow时，复制测试官网地址进去后测试。）
 
 ## 四、所有问题都修复后,打tag并自动发布正式包和生成releaseNote
