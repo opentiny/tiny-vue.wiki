@@ -30,6 +30,7 @@
 * 执行完前两步后会自动触发自动发布脚本：https://github.com/opentiny/tiny-vue/actions/workflows/auto-all-publish.yml
 
 ## 五、发布TinyVue正式官网
+* 更新 tiny-vue/examples/site/package.json 的版本号
 * 将对应版本生成的releaseNote复制到官网更新日志`changelog.md` `changelog-en.md`： https://github.com/opentiny/tiny-vue/tags
 * 删除最旧版本的更新日志信息，仅保留三个版本。  推送到release分支上，再同步回dev分支。
 * 更新playground组件版本。
@@ -51,6 +52,8 @@ const isPreview = searchObj.get('openMode') === 'preview' // 是否多端弹窗�
 + const versions = ['3.25', '3.24', '3.23']
 ```
 * 等TinyVue包都入库后发布正式官网
+* 发布vue-docs 包：  直接在 sites 下执行：pnpm pub 命令
+* 执行完再看下新版本是否已发布：https://www.npmjs.com/package/@opentiny/vue-docs?activeTab=versions
 
 ## 六、后续正式包补丁版本发布
 * 后续所有的补丁版本发布都要打tag并生成releaseNote
