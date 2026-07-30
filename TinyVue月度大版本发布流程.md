@@ -57,10 +57,10 @@ const isPreview = searchObj.get('openMode') === 'preview' // 是否多端弹窗�
 
 1. **组件示例的文档 更新**：  找志超，其和来更新“数据库”中的版本  【华为云控制台上，更新版本号】 
 2. **文档页面与changelog 更新**: 需要更新 `https://github.com/opentiny/docs` 仓库，本地启动命令执行后， 进入`tiny-vue`目录再执行：
-`
+```bash
 git checkout dev
 git pull origin dev
-`
+```
 
 
 后续，请到内部发部官网，伏羲先上车，再变更、流水线。
