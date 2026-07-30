@@ -52,7 +52,7 @@ const isPreview = searchObj.get('openMode') === 'preview' // 是否多端弹窗�
 + const versions = ['3.25', '3.24', '3.23']
 ```
 * 等TinyVue包都入库后发布正式官网
-* 发布vue-docs 包：  直接在 sites 下执行：pnpm pub 命令 （不需要权限）
+* 发布vue-docs 包： 在github action **Dispatch Renderless Theme Runtime**中， run workflow时填写：docs 即可发包。
 * 执行完再看下新版本是否已发布：https://www.npmjs.com/package/@opentiny/vue-docs?activeTab=versions
 
 后续，请到内部发部官网，伏羲先上车，再变更、流水线。
