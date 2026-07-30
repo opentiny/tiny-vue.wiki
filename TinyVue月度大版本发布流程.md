@@ -55,6 +55,14 @@ const isPreview = searchObj.get('openMode') === 'preview' // 是否多端弹窗�
 * 发布vue-docs 包： 在github action **Dispatch Renderless Theme Runtime**中，分支一定选择 **release分支**， run workflow时填写：**docs** 即可发包。
 * 执行完再看下新版本是否已发布：https://www.npmjs.com/package/@opentiny/vue-docs?activeTab=versions
 
+1. **组件示例的文档 更新**：  找志超，其和来更新“数据库”中的版本  【华为云控制台上，更新版本号】 
+2. **文档页面与changelog 更新**: 需要更新 `https://github.com/opentiny/docs` 仓库，本地启动命令执行后， 进入`tiny-vue`目录再执行：
+`
+git checkout dev
+git pull origin dev
+`
+
+
 后续，请到内部发部官网，伏羲先上车，再变更、流水线。
 
 ## 六、后续正式包补丁版本发布
